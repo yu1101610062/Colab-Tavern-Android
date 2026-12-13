@@ -1,0 +1,10 @@
+* text=auto
+*.bat text eol=crlf
+gradlew text eol=lf
+*.ps1 text eol=lf
+*.kt text eol=lf
+*.tsx text eol=lf
+*.ts text eol=lf
+*.py text eol=lf
+*.jar binary
+*.png binary

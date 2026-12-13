@@ -1,0 +1,620 @@
+{
+  "iq4_xs": {
+    "repo": "bartowski/TheDrummer_GLM-Steam-320B-A18B-v2-GGUF",
+    "rev": "edf3dfdf9e97855a2875c5a5c56be7ceb4797c4c",
+    "files": [
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS/TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS-00001-of-00005.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS-00001-of-00005.gguf",
+        "size": 38987480832,
+        "digest": "398073bad96d4074b3c67920a1be19a453384c043bdbe5d661b2528da4b2fb81"
+      },
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS/TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS-00002-of-00005.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS-00002-of-00005.gguf",
+        "size": 39078279872,
+        "digest": "f3895c714c908adf10c02d56e287e8f8f32b0fde26df758f0bd0ab2076f6a957"
+      },
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS/TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS-00003-of-00005.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS-00003-of-00005.gguf",
+        "size": 39073879072,
+        "digest": "23da4a9c65dbb13ce338e7311d058afc1bb7956f0c7d74b7c4a1fcc81b63286e"
+      },
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS/TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS-00004-of-00005.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS-00004-of-00005.gguf",
+        "size": 38930001248,
+        "digest": "53be1f4bf811443030b2687d1495179e597eed0cbdf0ce0ded76f4a3e78dc40a"
+      },
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS/TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS-00005-of-00005.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ4_XS-00005-of-00005.gguf",
+        "size": 21675240064,
+        "digest": "0a48726bec0e9e831cef7fe02665d68d0e0cf79b7d2f5171c76c5026cdfe59d8"
+      }
+    ]
+  },
+  "iq3_xxs": {
+    "repo": "bartowski/TheDrummer_GLM-Steam-320B-A18B-v2-GGUF",
+    "rev": "edf3dfdf9e97855a2875c5a5c56be7ceb4797c4c",
+    "files": [
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ3_XXS/TheDrummer_GLM-Steam-320B-A18B-v2-IQ3_XXS-00001-of-00004.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ3_XXS-00001-of-00004.gguf",
+        "size": 39610574656,
+        "digest": "365f5cebd9657958faf984f2ed3dfdbb62dbc58812b90e52d1a908d6d62244df"
+      },
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ3_XXS/TheDrummer_GLM-Steam-320B-A18B-v2-IQ3_XXS-00002-of-00004.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ3_XXS-00002-of-00004.gguf",
+        "size": 39531822240,
+        "digest": "c746a0a9e1349798b5fec89a5d239d166d6433b5b79543df8898588114f7866a"
+      },
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ3_XXS/TheDrummer_GLM-Steam-320B-A18B-v2-IQ3_XXS-00003-of-00004.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ3_XXS-00003-of-00004.gguf",
+        "size": 39132593824,
+        "digest": "948e919ccc5cde50b208a913498670e24c20aa0f3d34ba233c174fa820bf02e3"
+      },
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ3_XXS/TheDrummer_GLM-Steam-320B-A18B-v2-IQ3_XXS-00004-of-00004.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ3_XXS-00004-of-00004.gguf",
+        "size": 20550156992,
+        "digest": "06c646d5b5844188b4d5bcf05bde2b3e4581598d75a261945d4901275f6f6ac9"
+      }
+    ]
+  },
+  "iq2_m": {
+    "repo": "bartowski/TheDrummer_GLM-Steam-320B-A18B-v2-GGUF",
+    "rev": "edf3dfdf9e97855a2875c5a5c56be7ceb4797c4c",
+    "files": [
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_M/TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_M-00001-of-00004.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_M-00001-of-00004.gguf",
+        "size": 39934715776,
+        "digest": "16b9111dc392990768a828bc35f5701e30b7e9b909d700de4d44a5d59b753533"
+      },
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_M/TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_M-00002-of-00004.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_M-00002-of-00004.gguf",
+        "size": 39284352480,
+        "digest": "1901fa4dcaae3accf4a37fea4a82b34937cc42f017348be4553208e7e00723da"
+      },
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_M/TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_M-00003-of-00004.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_M-00003-of-00004.gguf",
+        "size": 39995410304,
+        "digest": "3bc5fa72deaebdad5ad4d3afae81b75fa7c945ff1b6f4ee62d941ea15bad32aa"
+      },
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_M/TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_M-00004-of-00004.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_M-00004-of-00004.gguf",
+        "size": 1403588704,
+        "digest": "99b977ef6ae27f0f21acbe971c8e89789c6327ff3685b229d9c75586f004bc7d"
+      }
+    ]
+  },
+  "iq2_xxs": {
+    "repo": "bartowski/TheDrummer_GLM-Steam-320B-A18B-v2-GGUF",
+    "rev": "edf3dfdf9e97855a2875c5a5c56be7ceb4797c4c",
+    "files": [
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_XXS/TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_XXS-00001-of-00003.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_XXS-00001-of-00003.gguf",
+        "size": 39641764096,
+        "digest": "2d7b70c33e108d8716a19d6ab0c5b42d1eb41965b04241128c85b9dbc19a0bc2"
+      },
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_XXS/TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_XXS-00002-of-00003.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_XXS-00002-of-00003.gguf",
+        "size": 39389798368,
+        "digest": "77a2c4a34977d805a7a4f18a8e3162361e12cf251516cdd6288b79cd8c980021"
+      },
+      {
+        "src": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_XXS/TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_XXS-00003-of-00003.gguf",
+        "name": "TheDrummer_GLM-Steam-320B-A18B-v2-IQ2_XXS-00003-of-00003.gguf",
+        "size": 17599149024,
+        "digest": "1e953b258ce86133619557691df742da0591f660b99751e5de222674e0e3da28"
+      }
+    ]
+  },
+  "exl3_2bpw": {
+    "repo": "VRAMPoor/GLM-Steam-320B-A18B-v2-exl3",
+    "rev": "dcb10aa1c73daf85a48a903caa313dc6be62cc12",
+    "files": [
+      {
+        "src": "chat_template.jinja",
+        "name": "chat_template.jinja",
+        "size": 10838,
+        "digest": "git:13c2466c47c7a994360ab82c9e03e04962fa06c6"
+      },
+      {
+        "src": "config.json",
+        "name": "config.json",
+        "size": 86530,
+        "digest": "git:13dd5a00c8de5b7b997fe77b25b8de3d05326084"
+      },
+      {
+        "src": "generation_config.json",
+        "name": "generation_config.json",
+        "size": 194,
+        "digest": "git:637ee6afa5c6ebfba4eb24bd5b9df68550143597"
+      },
+      {
+        "src": "model-00001-of-00012.safetensors",
+        "name": "model-00001-of-00012.safetensors",
+        "size": 7432629472,
+        "digest": "947bb1db390dbc10ecac240f3347bf56a97e605a4e2385dc4ed802b02abd8463"
+      },
+      {
+        "src": "model-00002-of-00012.safetensors",
+        "name": "model-00002-of-00012.safetensors",
+        "size": 7676876178,
+        "digest": "2e39d0c7087b2abd313b1a56425862b344f34f942263ecbbec5a403408c74698"
+      },
+      {
+        "src": "model-00003-of-00012.safetensors",
+        "name": "model-00003-of-00012.safetensors",
+        "size": 7676890170,
+        "digest": "484e7e78e8093558de4545586190da390f3a48ac30605418a1ddbede1b0fa629"
+      },
+      {
+        "src": "model-00004-of-00012.safetensors",
+        "name": "model-00004-of-00012.safetensors",
+        "size": 7676890170,
+        "digest": "23cc042f6d8f1d88240b86aa6128b26594f7e5779a26a3199169f547262198fd"
+      },
+      {
+        "src": "model-00005-of-00012.safetensors",
+        "name": "model-00005-of-00012.safetensors",
+        "size": 7676890170,
+        "digest": "6a6cf772702ac73330bf812a5539badb541b259cee915509ecf6ac42b2a6af66"
+      },
+      {
+        "src": "model-00006-of-00012.safetensors",
+        "name": "model-00006-of-00012.safetensors",
+        "size": 7676890170,
+        "digest": "8ab56e0c88e1e8842467d697e354a73cc222528c1cfe543a7176acf2c77b6d35"
+      },
+      {
+        "src": "model-00007-of-00012.safetensors",
+        "name": "model-00007-of-00012.safetensors",
+        "size": 7676890170,
+        "digest": "f5583d6d207b98ec8033d3f94511ae03a775e66f8c6748ae4fb8e062ee5810d8"
+      },
+      {
+        "src": "model-00008-of-00012.safetensors",
+        "name": "model-00008-of-00012.safetensors",
+        "size": 7676890170,
+        "digest": "2101edbb7eecc1acb1c2d4ca171b0a787b0cf723bec59fc34f5c1ddf17d043aa"
+      },
+      {
+        "src": "model-00009-of-00012.safetensors",
+        "name": "model-00009-of-00012.safetensors",
+        "size": 7676890170,
+        "digest": "dd284bdddced68d9fa66d70c9b741bda5718bdb456c9d5ac2d085d13c00019e8"
+      },
+      {
+        "src": "model-00010-of-00012.safetensors",
+        "name": "model-00010-of-00012.safetensors",
+        "size": 7676890170,
+        "digest": "0cbd63314da72bed9ce5c348ee372a5d316e61bebc6bea7574ce2bb72141020f"
+      },
+      {
+        "src": "model-00011-of-00012.safetensors",
+        "name": "model-00011-of-00012.safetensors",
+        "size": 6258615608,
+        "digest": "b62590f20e9c72f27054917edf918e4ebb6d2eb406b8676be4f452b2f0af40c8"
+      },
+      {
+        "src": "model-00012-of-00012.safetensors",
+        "name": "model-00012-of-00012.safetensors",
+        "size": 4370674650,
+        "digest": "a8537b932c928be9953130c3fc3bf704b417a2daeab569cb3f6d7e36ac0ec967"
+      },
+      {
+        "src": "model.safetensors.index.json",
+        "name": "model.safetensors.index.json",
+        "size": 16343097,
+        "digest": "f8091c4d6dc020c7c37cbd847c0dd087ee62f83ced5ee2a20b8aaac195c63b30"
+      },
+      {
+        "src": "processor_config.json",
+        "name": "processor_config.json",
+        "size": 909,
+        "digest": "git:3ec2a058b2cdec556eca0f621e8c5164eec213c2"
+      },
+      {
+        "src": "quantization_config.json",
+        "name": "quantization_config.json",
+        "size": 47905717,
+        "digest": "21e55b581b8493cdc89c97931f777f67bf17ad124b8c1e8005f4c0d4807d674d"
+      },
+      {
+        "src": "tokenizer.json",
+        "name": "tokenizer.json",
+        "size": 20217442,
+        "digest": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d"
+      },
+      {
+        "src": "tokenizer_config.json",
+        "name": "tokenizer_config.json",
+        "size": 761,
+        "digest": "git:e375fa0a4e16660ce0e2026e39374d35dad4c079"
+      }
+    ]
+  },
+  "exl3_3bpw": {
+    "repo": "MikeRoz/GLM-Steam-320B-A18B-v2-3.14bpw-h6-sc-exl3",
+    "rev": "5e053ade869e80119bc83d5337242370a1e0651c",
+    "files": [
+      {
+        "src": "chat_template.jinja",
+        "name": "chat_template.jinja",
+        "size": 10838,
+        "digest": "git:13c2466c47c7a994360ab82c9e03e04962fa06c6"
+      },
+      {
+        "src": "config.json",
+        "name": "config.json",
+        "size": 86530,
+        "digest": "git:5544995472ce8dcd4a6c1648181f2971c824e8f2"
+      },
+      {
+        "src": "generation_config.json",
+        "name": "generation_config.json",
+        "size": 194,
+        "digest": "git:637ee6afa5c6ebfba4eb24bd5b9df68550143597"
+      },
+      {
+        "src": "model-00001-of-00021.safetensors",
+        "name": "model-00001-of-00021.safetensors",
+        "size": 5964266799,
+        "digest": "6101ddc941dab3737ba6ff2c356944e4add2f40cf431ce254ced152d98b91f83"
+      },
+      {
+        "src": "model-00002-of-00021.safetensors",
+        "name": "model-00002-of-00021.safetensors",
+        "size": 6708094146,
+        "digest": "96baf64b86c9c512a542ef4e549bf4e3f7bc7d31e2ff9942693c36103a2c2db1"
+      },
+      {
+        "src": "model-00003-of-00021.safetensors",
+        "name": "model-00003-of-00021.safetensors",
+        "size": 5803764559,
+        "digest": "af0ccc5490a3a60a8edbc47aeaafdf9e237147fa90aef931afb3f23eb1d88fbd"
+      },
+      {
+        "src": "model-00004-of-00021.safetensors",
+        "name": "model-00004-of-00021.safetensors",
+        "size": 5802124482,
+        "digest": "7a8dc5e29a560e7c03805310d8737e5ec4cbf4cba075e68989a53c534a9af61c"
+      },
+      {
+        "src": "model-00005-of-00021.safetensors",
+        "name": "model-00005-of-00021.safetensors",
+        "size": 5803771561,
+        "digest": "3eced5c34463231490c02f1a44e451b398bf01b61fe639410fc641df46544dee"
+      },
+      {
+        "src": "model-00006-of-00021.safetensors",
+        "name": "model-00006-of-00021.safetensors",
+        "size": 5802131472,
+        "digest": "5055a4bb9e08102a73b375c0322da20ae0446a2c4db2e3827b9d37af96a42a99"
+      },
+      {
+        "src": "model-00007-of-00021.safetensors",
+        "name": "model-00007-of-00021.safetensors",
+        "size": 7615711593,
+        "digest": "1ea5cdb7f107a69add350c6b75ddc1f20a6c1f5e75ac2f182ee7537a087f6be4"
+      },
+      {
+        "src": "model-00008-of-00021.safetensors",
+        "name": "model-00008-of-00021.safetensors",
+        "size": 6708101840,
+        "digest": "729b2edb2f22c7e56790c70d27f10c3dc67c9ebf37a78707d89620c31e701262"
+      },
+      {
+        "src": "model-00009-of-00021.safetensors",
+        "name": "model-00009-of-00021.safetensors",
+        "size": 6709741929,
+        "digest": "a7860e12f403fae910408144abc6ac921407db7288209460d97c30dcc4f0725a"
+      },
+      {
+        "src": "model-00010-of-00021.safetensors",
+        "name": "model-00010-of-00021.safetensors",
+        "size": 5802131472,
+        "digest": "239f37c721542741e4d330335808391538ed9175da91026460af5b77224f7a5f"
+      },
+      {
+        "src": "model-00011-of-00021.safetensors",
+        "name": "model-00011-of-00021.safetensors",
+        "size": 5803771561,
+        "digest": "9844bc9d3484170c63c4d9ea698e5fcf373a7ba72e9e874dca159412869ecc56"
+      },
+      {
+        "src": "model-00012-of-00021.safetensors",
+        "name": "model-00012-of-00021.safetensors",
+        "size": 5802131472,
+        "digest": "95c61aae4f66923f5dec1cb48f9f23de6097136ae558192b910c35ed2efb5871"
+      },
+      {
+        "src": "model-00013-of-00021.safetensors",
+        "name": "model-00013-of-00021.safetensors",
+        "size": 5803771561,
+        "digest": "027b9b332ebc7f52eae2f481daf21901a2b7468f45cbc4b7b6390e1f1a49bcb8"
+      },
+      {
+        "src": "model-00014-of-00021.safetensors",
+        "name": "model-00014-of-00021.safetensors",
+        "size": 5802131472,
+        "digest": "a9fb9acc67a633d5e48db0f6ca6cfcc7ab633f55511148aac152fea62045faa8"
+      },
+      {
+        "src": "model-00015-of-00021.safetensors",
+        "name": "model-00015-of-00021.safetensors",
+        "size": 5803771561,
+        "digest": "cb03cb3a306277ae9aab39d60ab8dcb1147c0fbe64d20d21dd58ad7f1330778c"
+      },
+      {
+        "src": "model-00016-of-00021.safetensors",
+        "name": "model-00016-of-00021.safetensors",
+        "size": 5802131472,
+        "digest": "3aa2ec2b6abb544edeb9fdeefc2e40c03d2f820f487fb6e4abb1f67f140356a0"
+      },
+      {
+        "src": "model-00017-of-00021.safetensors",
+        "name": "model-00017-of-00021.safetensors",
+        "size": 5803771561,
+        "digest": "a1317491ca3c397ada9c91fca7c673f3b1f1722d2aac40b2d96e29e06cc02af8"
+      },
+      {
+        "src": "model-00018-of-00021.safetensors",
+        "name": "model-00018-of-00021.safetensors",
+        "size": 5802131472,
+        "digest": "1ccd91cae0480b4981979bc6cd1f839a1e210db3a2fdfbc2f49dabdaed30b97b"
+      },
+      {
+        "src": "model-00019-of-00021.safetensors",
+        "name": "model-00019-of-00021.safetensors",
+        "size": 7798869049,
+        "digest": "98c67c26d50b157d15ddc13e25bc5d2f65b31334c29387eea111b2d892cf65c1"
+      },
+      {
+        "src": "model-00020-of-00021.safetensors",
+        "name": "model-00020-of-00021.safetensors",
+        "size": 8474962650,
+        "digest": "b602a4ead9a421d30f12b53b04605d09a384ac35a22d73cd999500058c724992"
+      },
+      {
+        "src": "model-00021-of-00021.safetensors",
+        "name": "model-00021-of-00021.safetensors",
+        "size": 4337644506,
+        "digest": "731baec30dae1db5feeaa1f51464901655e6213a8e801b5f7903320d7f0041e1"
+      },
+      {
+        "src": "model.safetensors.index.json",
+        "name": "model.safetensors.index.json",
+        "size": 16343098,
+        "digest": "d7f34e68bbebb2d8bf6eab38a2885fe88b6915fc84b9bd8777fb13eaf4835f59"
+      },
+      {
+        "src": "processor_config.json",
+        "name": "processor_config.json",
+        "size": 909,
+        "digest": "git:3ec2a058b2cdec556eca0f621e8c5164eec213c2"
+      },
+      {
+        "src": "quantization_config.json",
+        "name": "quantization_config.json",
+        "size": 47906009,
+        "digest": "06f21e922aaa358bf3acce533b8ee1c85345f944a8f6a36658e262f6984d8bf3"
+      },
+      {
+        "src": "tokenizer.json",
+        "name": "tokenizer.json",
+        "size": 20217442,
+        "digest": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d"
+      },
+      {
+        "src": "tokenizer_config.json",
+        "name": "tokenizer_config.json",
+        "size": 761,
+        "digest": "git:e375fa0a4e16660ce0e2026e39374d35dad4c079"
+      }
+    ]
+  },
+  "exl3_4bpw": {
+    "repo": "MikeRoz/GLM-Steam-320B-A18B-v2-4.10bpw-h6-sc-exl3",
+    "rev": "0b51df1b0749f076ec9f8653a8991a06b03660b6",
+    "files": [
+      {
+        "src": "chat_template.jinja",
+        "name": "chat_template.jinja",
+        "size": 10838,
+        "digest": "git:13c2466c47c7a994360ab82c9e03e04962fa06c6"
+      },
+      {
+        "src": "config.json",
+        "name": "config.json",
+        "size": 86530,
+        "digest": "git:718ebc5a564305fa0d624758a3f419a30582c546"
+      },
+      {
+        "src": "generation_config.json",
+        "name": "generation_config.json",
+        "size": 194,
+        "digest": "git:637ee6afa5c6ebfba4eb24bd5b9df68550143597"
+      },
+      {
+        "src": "model-00001-of-00023.safetensors",
+        "name": "model-00001-of-00023.safetensors",
+        "size": 6870236463,
+        "digest": "8808db665e7223e44716e23efed0f517a2713f927cb2c2b6d560adac9783298d"
+      },
+      {
+        "src": "model-00002-of-00023.safetensors",
+        "name": "model-00002-of-00023.safetensors",
+        "size": 8520034178,
+        "digest": "3d4ac76f6f0ab8c5de59784408d38cb0a86b48aebc7a728953f81a531668d022"
+      },
+      {
+        "src": "model-00003-of-00023.safetensors",
+        "name": "model-00003-of-00023.safetensors",
+        "size": 7615704591,
+        "digest": "de2c48254c3611f8e61bb45527405aac116217c8fa1f4fa4310c328197e12dba"
+      },
+      {
+        "src": "model-00004-of-00023.safetensors",
+        "name": "model-00004-of-00023.safetensors",
+        "size": 7614064514,
+        "digest": "5b22645ad40b5b365adc8fc85012def2ecc557283dfb57b23523385fcc056b7a"
+      },
+      {
+        "src": "model-00005-of-00023.safetensors",
+        "name": "model-00005-of-00023.safetensors",
+        "size": 7615711593,
+        "digest": "a7472df0522b1dbc12c62bb0d742c0e0b7f38d8eba13d3003d376cea8af80338"
+      },
+      {
+        "src": "model-00006-of-00023.safetensors",
+        "name": "model-00006-of-00023.safetensors",
+        "size": 7614071504,
+        "digest": "bffabb793a793f83854c82252785831e0dd0c0152e1f0d34edaf39238fa56107"
+      },
+      {
+        "src": "model-00007-of-00023.safetensors",
+        "name": "model-00007-of-00023.safetensors",
+        "size": 4713004768,
+        "digest": "46af91b7fc7e27fea945577c8727c2dd8de0dec54ca40f2c09e4a99ed665a814"
+      },
+      {
+        "src": "model-00008-of-00023.safetensors",
+        "name": "model-00008-of-00023.safetensors",
+        "size": 4714644857,
+        "digest": "4b3e7def32feb17c4d0a65a7490f586d4b09e3cdc6f1789a8d05041e7840ebc3"
+      },
+      {
+        "src": "model-00009-of-00023.safetensors",
+        "name": "model-00009-of-00023.safetensors",
+        "size": 8520041584,
+        "digest": "7d0505c82b531423be0df92cf28235fd35d4ad54a4d2a37bee69859b40ceea4a"
+      },
+      {
+        "src": "model-00010-of-00023.safetensors",
+        "name": "model-00010-of-00023.safetensors",
+        "size": 7615711593,
+        "digest": "dc08a345f7b7d2c5c1edb5574500f0852460332098e934f64078feceef853458"
+      },
+      {
+        "src": "model-00011-of-00023.safetensors",
+        "name": "model-00011-of-00023.safetensors",
+        "size": 7614071504,
+        "digest": "c4560c6107fb74a997556cfbc466eebe155748cdc71280c7b1a972bcadb98b52"
+      },
+      {
+        "src": "model-00012-of-00023.safetensors",
+        "name": "model-00012-of-00023.safetensors",
+        "size": 7615711593,
+        "digest": "f3fdc1fc4b70c7e37653246424fb633eac5afcc42f79c770b01d48d48ec2f4ae"
+      },
+      {
+        "src": "model-00013-of-00023.safetensors",
+        "name": "model-00013-of-00023.safetensors",
+        "size": 7614071504,
+        "digest": "d9e208f82fbb16cd43533a7be7e73a2a0939077678c69dfcbb020d307685a640"
+      },
+      {
+        "src": "model-00014-of-00023.safetensors",
+        "name": "model-00014-of-00023.safetensors",
+        "size": 7615711593,
+        "digest": "6c61e4479ed16eee1eb415c9e79da258fe1da99327c278b36462c1310a77046c"
+      },
+      {
+        "src": "model-00015-of-00023.safetensors",
+        "name": "model-00015-of-00023.safetensors",
+        "size": 7614071504,
+        "digest": "6533a0e28426c2473d2d3afbf7018cdfb4cbfd7fd9e6dd51f3f41d8529482f58"
+      },
+      {
+        "src": "model-00016-of-00023.safetensors",
+        "name": "model-00016-of-00023.safetensors",
+        "size": 7615711593,
+        "digest": "b7e37a8a95de74ecbf2edd4eb4227c08f1497eb6d7e43d0b5b2f215e2e6efe28"
+      },
+      {
+        "src": "model-00017-of-00023.safetensors",
+        "name": "model-00017-of-00023.safetensors",
+        "size": 7614071504,
+        "digest": "72463d4d884d392c9b11025a09b30990952251080e9d12fc31b73fe93981ea74"
+      },
+      {
+        "src": "model-00018-of-00023.safetensors",
+        "name": "model-00018-of-00023.safetensors",
+        "size": 7615711593,
+        "digest": "1c884f77b10e45cda5a0ed65e64bb2a51cf8cc3edce6f0996db996ea1ac1a3ce"
+      },
+      {
+        "src": "model-00019-of-00023.safetensors",
+        "name": "model-00019-of-00023.safetensors",
+        "size": 7614071504,
+        "digest": "9c888ef1c6f3267cadb7de79d7ea2af6be9e33f76ad4ca1610fdb4a22605af78"
+      },
+      {
+        "src": "model-00020-of-00023.safetensors",
+        "name": "model-00020-of-00023.safetensors",
+        "size": 7615711593,
+        "digest": "f789acc79d18619df5e105535f87cef05564d3de0e295a834e19a6cc639e1557"
+      },
+      {
+        "src": "model-00021-of-00023.safetensors",
+        "name": "model-00021-of-00023.safetensors",
+        "size": 5802131472,
+        "digest": "4fca10b70c46e2dd8202a59c24388afbfe345acf7e8d24f43cd72def9249514d"
+      },
+      {
+        "src": "model-00022-of-00023.safetensors",
+        "name": "model-00022-of-00023.safetensors",
+        "size": 5803771561,
+        "digest": "c35f41b7a72e59a9a4af841d9883a604cafdcbccb8aada900e9c26a6b52f2b96"
+      },
+      {
+        "src": "model-00023-of-00023.safetensors",
+        "name": "model-00023-of-00023.safetensors",
+        "size": 7731647795,
+        "digest": "5658c0355f921ba672a60414a0057df31f65a4e2ae6f133c999b9084081615f2"
+      },
+      {
+        "src": "model.safetensors.index.json",
+        "name": "model.safetensors.index.json",
+        "size": 16343098,
+        "digest": "d7cbdf6411657f12b64f13d59b6d896fa110191a7d2062dab005559ca3ed1644"
+      },
+      {
+        "src": "processor_config.json",
+        "name": "processor_config.json",
+        "size": 909,
+        "digest": "git:3ec2a058b2cdec556eca0f621e8c5164eec213c2"
+      },
+      {
+        "src": "quantization_config.json",
+        "name": "quantization_config.json",
+        "size": 47906009,
+        "digest": "a90546aa8d0d804aa728542c4d0a8fc7a20e56c1dbcd23a50a4fae7b6cd2a1bc"
+      },
+      {
+        "src": "tokenizer.json",
+        "name": "tokenizer.json",
+        "size": 20217442,
+        "digest": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d"
+      },
+      {
+        "src": "tokenizer_config.json",
+        "name": "tokenizer_config.json",
+        "size": 761,
+        "digest": "git:e375fa0a4e16660ce0e2026e39374d35dad4c079"
+      }
+    ]
+  }
+}
