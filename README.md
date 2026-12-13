@@ -64,10 +64,13 @@ curl -N http://127.0.0.1:8081/v1/chat/completions \
 .\scripts\setup.ps1 -ToolsOnly
 .\.sdk\nsh\bin\nsh.exe check ui
 .\.sdk\nsh\bin\nsh.exe test ui
-python -m pip install requests
+python -m pip install requests ipykernel
 python -m unittest discover -s tests -v
+python tests/kernel_smoke.py
 .\gradlew.bat :app:testDebugUnitTest :app:assembleDebug
 python scripts/audit.py --apk app/build/outputs/apk/debug/app-debug.apk
 ```
+
+`kernel_smoke.py` 使用本机临时 IPython 内核，检查初始化、消息、心跳、重连和停止。测试会替换云端部署、释放和推理，不请求远端资源。
 
 CI 只构建和检查临时调试包，不上传 APK。凭据扫描使用文件名和特征规则，不能证明所有可能的秘密都不存在。提交前也请人工审阅变更。依赖和上游模型见 [第三方说明](THIRD_PARTY_NOTICES.md)。
